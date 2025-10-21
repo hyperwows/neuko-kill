@@ -1,0 +1,1 @@
+Whack the Head v2 - EASY(30s) / HARD(20s). Open public/index.html to play.
